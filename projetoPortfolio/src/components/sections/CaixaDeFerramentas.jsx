@@ -1,4 +1,4 @@
-const tecnologias = ["React", "TypeScript", "JavaScript", "Tailwind CSS", "HTML5", "CSS3", "Git", "Figma"];
+const tecnologias = ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "React", "Git", "Figma"];
 
 function CaixaDeFerramentas() {
   const itensSlide = [...tecnologias, ...tecnologias];
@@ -14,10 +14,7 @@ function CaixaDeFerramentas() {
           <div className="animate-marquee">
             <ul className="flex items-center gap-8 pr-8 sm:gap-10 sm:pr-10">
               {itensSlide.map((tech, index) => (
-                <li
-                  key={`${tech}-${index}`}
-                  className="select-none whitespace-nowrap font-sans text-base text-[#E2E6F3] sm:text-lg"
-                >
+                <li key={`${tech}-${index}`} className="select-none whitespace-nowrap font-sans text-base text-[#E2E6F3] sm:text-lg">
                   {tech}
                 </li>
               ))}

@@ -7,7 +7,7 @@ function Introducao() {
 
   return (
     <section id="inicio" className="mx-auto grid w-full max-w-7xl grid-cols-1 lg:grid-cols-2">
-      <div className="flex min-h-[560px] flex-col justify-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:min-h-[700px] lg:py-24">
+      <div className="flex min-h-140 flex-col justify-center gap-12 px-5 py-16 sm:px-8 sm:py-20 lg:min-h-175 lg:py-24">
         <div className="flex flex-col items-start gap-4">
           <span className="w-fit max-w-full rounded-full bg-[#171A30] px-4 py-2 text-center font-mono text-xs text-accent sm:text-sm">
             ● DISPONIVEL PARA NOVOS PROJETOS
@@ -31,7 +31,7 @@ function Introducao() {
         </div>
       </div>
 
-      <div className="flex items-center justify-center px-5 pb-16 sm:px-8 lg:min-h-[700px] lg:py-24">
+      <div className="flex items-center justify-center px-5 pb-16 sm:px-8 lg:min-h-175 lg:py-24">
         <div className="w-full max-w-md overflow-hidden rounded-2xl border border-line bg-surface/90 font-mono shadow-2xl">
           <div className="relative flex items-center border-b border-line bg-surface-raised px-5 py-3.5">
             <div className="flex items-center gap-2">

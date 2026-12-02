@@ -8,11 +8,9 @@ function Footer() {
       <div className="mx-auto flex w-full max-w-7xl flex-col items-center justify-between gap-5 px-5 py-8 text-center sm:px-8 md:flex-row md:text-left">
         <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-5">
           <span className="font-sans text-lg font-semibold text-ink">
-            Luiz Guilherme<span className="text-accent">.</span>
+            LUIZ DELILA<span className="text-accent">.</span>
           </span>
-          <span className="font-mono text-[11px] uppercase tracking-wider text-muted/70">
-            FEITO COM INTENÇÃO. © 2026
-          </span>
+          <span className="font-mono text-[11px] uppercase tracking-wider text-muted/70">FEITO COM INTENÇÃO. © 2026</span>
         </div>
 
         <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 font-mono text-xs text-muted">

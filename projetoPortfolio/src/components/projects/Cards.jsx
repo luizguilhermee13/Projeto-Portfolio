@@ -1,30 +1,33 @@
-import projeto1Img from "@/assets/temp.jpg";
+import projeto1Img from "@/assets/gerenciadorPneus2.png";
+import projeto2Img from "@/assets/cafeteriaGoument.png";
+import projeto3Img from "@/assets/pokedex.png";
+import projeto4Img from "@/assets/bikcraft.png";
 
 function Cards() {
   const conteudoCards = [
     {
       id: 1,
-      titulo: "Projeto 1",
+      titulo: "Gerenciador de Pneus",
       imagem: projeto1Img,
-      tecnologias: "teste1 ,teste2",
+      tecnologias: "HTML5 , CSS3 , TAILWIND CSS, Javascript, Node , SQLITE/POSTGRE , Postman , Supabase , Render, Vencel e GitHub",
     },
     {
       id: 2,
-      titulo: "Projeto 2",
-      imagem: projeto1Img,
-      tecnologias: "teste1 ,teste2",
+      titulo: "Cafeteria Gourmet",
+      imagem: projeto2Img,
+      tecnologias: "HTML5 , CSS3 , TAILWIND CSS, Javascript, Vencel e GitHub",
     },
     {
       id: 3,
-      titulo: "Projeto 3",
-      imagem: projeto1Img,
-      tecnologias: "teste1 ,teste2",
+      titulo: "Pokedex",
+      imagem: projeto3Img,
+      tecnologias: "HTML5 , CSS3 , TAILWIND CSS, Javascript, React, Node , Render e GitHub",
     },
     {
       id: 4,
-      titulo: "Projeto 4",
-      imagem: projeto1Img,
-      tecnologias: "teste1 ,teste2",
+      titulo: "Bikcraft",
+      imagem: projeto4Img,
+      tecnologias: "HTML5 , CSS3, Javascript e GitHub",
     },
   ];
 
@@ -33,9 +36,9 @@ function Cards() {
       {conteudoCards.map((card) => (
         <article
           key={card.id}
-          className="overflow-hidden rounded-2xl border border-line bg-surface transition-transform duration-300 hover:-translate-y-1"
+          className="overflow-hidden rounded-2xl border border-line bg-surface transition-transform duration-300 hover:-translate-y-1 cursor-pointer"
         >
-          <img src={card.imagem} alt={card.titulo} className="aspect-[16/10] w-full object-cover" />
+          <img src={card.imagem} alt={card.titulo} className="aspect-16/10 w-full object-cover" />
 
           <div className="p-4 sm:p-5">
             <h3 className="text-lg font-semibold text-ink">{card.titulo}</h3>
