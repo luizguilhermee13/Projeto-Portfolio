@@ -31,11 +31,11 @@ function SectionProcesso() {
           {etapas.map((etapa) => (
             <div key={etapa.numero} className="flex flex-col gap-3 border-t border-line pt-6">
               <div className="flex items-baseline gap-4">
-                <span className="shrink-0 font-mono text-xs text-accent-strong">{etapa.numero}</span>
+                <span className="shrink-0 font-mono text-md text-accent-strong">{etapa.numero}</span>
                 <h3 className="font-sans text-lg font-medium text-ink">{etapa.titulo}</h3>
               </div>
 
-              <p className="pl-8 font-sans text-sm leading-relaxed text-subtle">{etapa.descricao}</p>
+              <p className="pl-8 font-sans text-md leading-relaxed text-subtle">{etapa.descricao}</p>
             </div>
           ))}
         </div>
@@ -90,10 +90,10 @@ function SectionProcesso() {
                 </svg>
               </a>
 
-              <span className="break-all font-mono text-xs text-line">luizguidelila@gmail.com</span>
+              <span className="break-all font-mono text-md text-line">luizguidelila@gmail.com</span>
             </div>
 
-            <span className="font-mono text-[11px] uppercase tracking-widest text-line md:text-right">
+            <span className="font-mono text-[14px] uppercase tracking-widest text-line md:text-right">
               O PRÓXIMO PROJETO PODE SER O SEU.
             </span>
           </div>
