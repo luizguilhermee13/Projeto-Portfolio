@@ -1,4 +1,6 @@
 import { Link } from "react-router-dom";
+import Cards from "@/components/projects/Cards";
+import { projetos } from "@/data/projetos";
 
 function Projetos() {
   return (
@@ -7,7 +9,7 @@ function Projetos() {
         ← Voltar
       </Link>
       <h1 className="mt-6 text-4xl font-medium text-ink">Projetos</h1>
-      {/* Adicione o conteúdo desta página aqui. */}
+      <Cards projetos={projetos} />
     </section>
   );
 }
