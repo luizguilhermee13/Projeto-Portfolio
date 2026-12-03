@@ -52,7 +52,7 @@ function SectionSobre() {
           </div>
 
           <div className="flex justify-start lg:justify-end">
-            <Button className="w-full sm:w-auto">Mais Sobre Mim</Button>
+            <Button to="/sobre" className="w-full sm:w-auto">Mais Sobre Mim</Button>
           </div>
         </div>
       </div>
