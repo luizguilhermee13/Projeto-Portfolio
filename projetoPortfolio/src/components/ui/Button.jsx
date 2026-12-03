@@ -1,10 +1,14 @@
+import { Link } from "react-router-dom";
+
 const buttonBase =
   "group inline-flex min-h-11 items-center justify-between gap-6 rounded-full px-5 py-2.5 text-sm transition-colors cursor-pointer sm:min-w-52";
 
-export const Button = ({ children, className = "", ...props }) => {
+export const Button = ({ children, className = "", to, ...props }) => {
+  const Element = to ? Link : "button";
+
   return (
-    <button
-      type="button"
+    <Element
+      {...(to ? { to } : { type: "button" })}
       {...props}
       className={[
         buttonBase,
@@ -29,7 +33,7 @@ export const Button = ({ children, className = "", ...props }) => {
         <line x1="7" y1="17" x2="17" y2="7" />
         <polyline points="7 7 17 7 17 17" />
       </svg>
-    </button>
+    </Element>
   );
 };
 

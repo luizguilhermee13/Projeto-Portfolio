@@ -23,7 +23,7 @@ function ProjetosFeitos() {
 
         <div className="flex flex-col gap-5 border-t border-line-soft pt-6 sm:flex-row sm:items-center sm:justify-between">
           <span className="font-mono text-xs text-muted sm:text-sm">CADA PROJETO, UMA NOVA FORMA DE RESOLVER</span>
-          <Button className="w-full sm:w-auto">Ver mais Projetos</Button>
+          <Button to="/projetos" className="w-full sm:w-auto">Ver mais Projetos</Button>
         </div>
       </div>
     </section>
