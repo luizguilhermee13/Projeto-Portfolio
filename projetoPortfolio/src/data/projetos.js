@@ -10,6 +10,8 @@ import projeto9Img from "@/assets/projetoCarrinho.png";
 import projeto10Img from "@/assets/projetoYtApi.png";
 import projeto11Img from "@/assets/projetoTwitter.png";
 import projeto12Img from "@/assets/projetoPortfolio.png";
+import projeto13Img from "@/assets/ProjetoGuiaAnsal.png";
+import projeto14Img from "@/assets/projetoShopify.png";
 
 import imagemPadrao from "@/assets/temp.jpg";
 
@@ -88,28 +90,12 @@ export const projetos = [
   },
   {
     id: 5,
-    titulo: "Miranda Treinamentos",
-    imagem: imagemPadrao,
-    descricao: "Aplicação web progressiva para cadastro e consulta de locais e equipamentos de segurança, utilizando QR Codes.",
-    tecnologias: [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "React",
-      "Vite",
-      "React Router",
-      "Tailwind CSS",
-      "Node.js",
-      "Express",
-      "Supabase",
-      "PostgreSQL",
-      "PWA",
-      "QR Code",
-      "Firebase",
-      "GitHub",
-    ],
-    link: "https://github.com/luizguilhermee13/Miranda-Treinamentos",
-    repositorio: "https://github.com/luizguilhermee13/Miranda-Treinamentos",
+    titulo: "Landing Page Shopify",
+    imagem: projeto14Img,
+    descricao: "Projeto proposto pelo curso Codi Academy para praticar o uso do HTML5 e CSS3",
+    tecnologias: ["HTML5", "CSS3"],
+    link: "https://github.com/luizguilhermee13/landingPage_shopify",
+    repositorio: "https://github.com/luizguilhermee13/landingPage_shopify",
   },
   {
     id: 6,
@@ -136,7 +122,7 @@ export const projetos = [
   {
     id: 7,
     titulo: "Guia Ansal - Gestão de Pneus",
-    imagem: projeto6Img,
+    imagem: projeto13Img,
     descricao: "Central de guias operacionais e materiais de treinamento para auxiliar colaboradores nos processos de gestão de pneus.",
     tecnologias: ["HTML5", "CSS3", "JavaScript", "GitHub"],
     link: "https://github.com/luizguilhermee13/GuiaPneusAnsal",
@@ -148,8 +134,8 @@ export const projetos = [
     imagem: projeto7Img,
     descricao: "landing page Google",
     tecnologias: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "GitHub"],
-    link: "https://github.com/luizguilhermee13/sistema-ocr-backend",
-    repositorio: "https://github.com/luizguilhermee13/sistema-ocr-backend",
+    link: "https://github.com/luizguilhermee13/Projetos_Curtos_Front-End/tree/main/google",
+    repositorio: "https://github.com/luizguilhermee13/Projetos_Curtos_Front-End/tree/main/google",
   },
   {
     id: 9,
