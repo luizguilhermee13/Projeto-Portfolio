@@ -6,10 +6,10 @@ import RoadmapConnector from "@/components/roadmap/RoadmapConnector";
 import SkillDialog from "@/components/roadmap/SkillDialog";
 
 const colunas = {
-  1: "sm:grid-cols-1 sm:max-w-xs",
-  2: "sm:grid-cols-2",
-  3: "sm:grid-cols-3",
-  4: "sm:grid-cols-4",
+  1: "max-w-xs",
+  2: "sm:grid-cols-2 sm:max-w-none",
+  3: "md:grid-cols-3 md:max-w-none",
+  4: "lg:grid-cols-4 lg:max-w-none",
 };
 
 function Roadmap() {
@@ -29,7 +29,7 @@ function Roadmap() {
       </Link>
 
       <div className="mt-10 flex flex-col gap-8 border-b border-line pb-10 lg:flex-row lg:items-end lg:justify-between">
-        <div className="max-w-3xl">
+        <div className="min-w-0 max-w-3xl">
           <p className="font-mono text-sm text-accent">03 / APRENDIZADO CONTÍNUO</p>
           <h1 className="mt-4 text-4xl font-medium leading-tight tracking-tight text-ink sm:text-6xl lg:text-7xl">
             Meu roadmap<span className="text-accent">.</span>
@@ -38,13 +38,13 @@ function Roadmap() {
             Minha jornada do front-end ao full stack. Explore as tecnologias, os conteúdos estudados e os próximos passos.
           </p>
         </div>
-        <div className="grid shrink-0 grid-cols-2 gap-3 sm:gap-4">
-          <div className="rounded-2xl border border-line bg-surface p-4 sm:p-5">
-            <p className="font-mono text-2xl text-accent">{totalHoras}h</p>
+        <div className="grid min-w-0 grid-cols-2 gap-3 sm:gap-4 lg:shrink-0">
+          <div className="min-w-0 rounded-2xl border border-line bg-surface p-3 sm:p-5">
+            <p className="font-mono text-xl text-accent sm:text-2xl">{totalHoras}h</p>
             <p className="mt-1 text-xs text-muted">Formação certificada</p>
           </div>
-          <div className="rounded-2xl border border-line bg-surface p-4 sm:p-5">
-            <p className="font-mono text-2xl text-accent">{certificadosRoadmap.length}</p>
+          <div className="min-w-0 rounded-2xl border border-line bg-surface p-3 sm:p-5">
+            <p className="font-mono text-xl text-accent sm:text-2xl">{certificadosRoadmap.length}</p>
             <p className="mt-1 text-xs text-muted">Cursos concluídos</p>
           </div>
         </div>
@@ -77,7 +77,7 @@ function Roadmap() {
               <p className="mt-1 text-xs leading-relaxed text-muted sm:text-sm">{etapa.descricao}</p>
             </div>
             <RoadmapConnector quantidade={etapa.skills.length} />
-            <div className={`mx-auto grid w-full max-w-sm grid-cols-1 gap-3 sm:max-w-none sm:gap-4 ${colunas[etapa.skills.length]}`}>
+            <div className={`mx-auto grid w-full max-w-md grid-cols-1 gap-3 sm:gap-4 ${colunas[etapa.skills.length]}`}>
               {etapa.skills.map((id) => (
                 <RoadmapSkill key={id} skill={skillsRoadmap[id]} onSelect={abrirSkill} />
               ))}
@@ -100,13 +100,13 @@ function Roadmap() {
         <h2 id="certificados-titulo" className="mt-3 text-3xl font-medium text-ink">Certificados.</h2>
         <div className="mt-6 grid gap-4 sm:grid-cols-2">
           {certificadosRoadmap.map((certificado) => (
-            <a key={certificado.url} href={certificado.url} target="_blank" rel="noopener noreferrer" className="group flex items-center justify-between gap-4 rounded-2xl border border-line bg-surface p-5 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
-              <div>
+            <a key={certificado.url} href={certificado.url} target="_blank" rel="noopener noreferrer" className="group flex min-w-0 items-center justify-between gap-4 rounded-2xl border border-line bg-surface p-5 transition-colors hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+              <div className="min-w-0">
                 <p className="font-mono text-xs text-accent">{certificado.instituicao} / {certificado.horas} HORAS</p>
                 <h3 className="mt-2 text-lg font-medium text-ink">{certificado.titulo}</h3>
                 <p className="mt-1 text-xs text-muted">Concluído em {certificado.conclusao}</p>
               </div>
-              <span aria-hidden="true" className="text-xl text-accent">↗</span>
+              <span aria-hidden="true" className="shrink-0 text-xl text-accent">↗</span>
             </a>
           ))}
         </div>

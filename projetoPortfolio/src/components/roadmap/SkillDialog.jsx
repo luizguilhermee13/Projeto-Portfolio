@@ -13,15 +13,15 @@ function SkillDialog({ dialogRef, skill, onClose }) {
       onClick={(event) => {
         if (event.target === event.currentTarget) fechar();
       }}
-      className="fixed inset-0 m-auto max-h-[85dvh] w-[calc(100%-2rem)] max-w-2xl overflow-y-auto rounded-2xl border border-line bg-surface p-0 text-ink shadow-2xl backdrop:bg-black/75 backdrop:backdrop-blur-sm"
+      className="fixed inset-0 m-auto max-h-[calc(100dvh_-_2rem)] sm:max-h-[85dvh] w-[calc(100%_-_2rem)] max-w-2xl overflow-y-auto overscroll-contain rounded-2xl border border-line bg-surface p-0 text-ink shadow-2xl backdrop:bg-black/75 backdrop:backdrop-blur-sm"
     >
-      <div className="p-5 sm:p-8">
+      <div className="p-4 sm:p-8">
         <div className="flex items-start justify-between gap-4">
-          <div>
+          <div className="min-w-0">
             <p className="font-mono text-xs text-accent">ROADMAP / DETALHES</p>
-            <h2 id="roadmap-dialog-title" className="mt-2 text-2xl font-medium sm:text-3xl">{skill?.nome || "Detalhes da tecnologia"}</h2>
+            <h2 id="roadmap-dialog-title" className="mt-2 text-xl font-medium leading-tight wrap-break-word sm:text-3xl">{skill?.nome || "Detalhes da tecnologia"}</h2>
           </div>
-          <button type="button" onClick={fechar} aria-label="Fechar detalhes" className="inline-flex size-10 shrink-0 cursor-pointer items-center justify-center rounded-full border border-line text-xl text-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-accent">×</button>
+          <button type="button" onClick={fechar} aria-label="Fechar detalhes" className="inline-flex size-11 shrink-0 cursor-pointer items-center justify-center rounded-full border border-line text-xl text-muted hover:text-ink focus-visible:outline-2 focus-visible:outline-accent">×</button>
         </div>
         {skill && (
           <>
@@ -31,7 +31,7 @@ function SkillDialog({ dialogRef, skill, onClose }) {
               <h3 className="font-medium text-ink">{skill.status === "futuro" ? "O que pretendo estudar" : "Conteúdos e conhecimentos"}</h3>
               <ul className="mt-3 space-y-2">
                 {skill.topicos.map((topico) => (
-                  <li key={topico} className="flex gap-3 text-sm leading-relaxed text-muted"><span className="text-accent" aria-hidden="true">•</span><span>{topico}</span></li>
+                  <li key={topico} className="flex gap-3 text-sm leading-relaxed text-muted"><span className="text-accent" aria-hidden="true">•</span><span className="min-w-0 wrap-break-word">{topico}</span></li>
                 ))}
               </ul>
             </div>

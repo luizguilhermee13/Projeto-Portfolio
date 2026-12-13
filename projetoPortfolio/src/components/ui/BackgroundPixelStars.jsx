@@ -242,19 +242,22 @@ export const BackgroundPixelStars = memo(() => {
   );
 
   useEffect(() => {
-    if (!canvasRef.current) return;
+    if (!canvasRef.current || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+    shootingStarsRef.current = [];
+    lastRenderTimeRef.current = 0;
     canvasRef.current.width = window.innerWidth;
     canvasRef.current.height = window.innerHeight;
 
     initBackgroundStars();
     animationFrameRef.current = requestAnimationFrame(animateCanvas);
 
+    let shootingStarTimeout;
     const createShootingStar = () => {
       const newStar = createNewShootingStar();
       shootingStarsRef.current = [...shootingStarsRef.current, newStar];
       const randomDelay = Math.random() * 4000 + 2000;
-      setTimeout(createShootingStar, randomDelay);
+      shootingStarTimeout = setTimeout(createShootingStar, randomDelay);
     };
 
     createShootingStar();
@@ -275,12 +278,13 @@ export const BackgroundPixelStars = memo(() => {
       if (animationFrameRef.current) {
         cancelAnimationFrame(animationFrameRef.current);
       }
+      clearTimeout(shootingStarTimeout);
       clearInterval(regenerationInterval);
       window.removeEventListener("resize", handleResize);
     };
   }, [animateCanvas, createNewShootingStar, initBackgroundStars, regenerateBackgroundStars]);
 
-  return <canvas ref={canvasRef} className="pointer-events-none fixed inset-0 z-0" />;
+  return <canvas ref={canvasRef} aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 h-full w-full motion-reduce:hidden" />;
 });
 
 export default BackgroundPixelStars;

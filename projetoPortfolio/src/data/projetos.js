@@ -3,7 +3,6 @@ import projeto2Img from "@/assets/cafeteriaGoument.png";
 import projeto3Img from "@/assets/pokedex.png";
 import projeto4Img from "@/assets/bikcraft.png";
 import projeto5Img from "@/assets/projetoTMDB.png";
-import projeto6Img from "@/assets/temp.jpg";
 import projeto7Img from "@/assets/google.png";
 import projeto8Img from "@/assets/projetoTodo.png";
 import projeto9Img from "@/assets/projetoCarrinho.png";
@@ -13,10 +12,7 @@ import projeto12Img from "@/assets/projetoPortfolio.png";
 import projeto13Img from "@/assets/ProjetoGuiaAnsal.png";
 import projeto14Img from "@/assets/projetoShopify.png";
 
-import imagemPadrao from "@/assets/temp.jpg";
-
 // Os quatro primeiros projetos são exibidos na Home com slice(0, 4).
-// Nos demais, substitua imagemPadrao quando adicionar as respectivas imagens.
 // Gerenciador de Pneus: tecnologias incluem a evolução das versões anterior e atual.
 export const projetos = [
   {

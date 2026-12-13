@@ -1,38 +1,70 @@
-# 🚀 Portfólio Pessoal — Luiz Delila
+# Portfólio Pessoal — Luiz Delila
 
-Este repositório contém o código-fonte do meu portfólio pessoal, desenvolvido para apresentar meus projetos, habilidades técnicas e experiências na área de desenvolvimento front-end.
+Portfólio desenvolvido em React para apresentar meus projetos, experiências profissionais, formação e evolução no desenvolvimento web. A interface foi prototipada no Figma e segue uma identidade visual própria, com layout adaptável e fundo animado em Canvas.
 
-🔗 **Acesse o projeto online:** [https://projeto-portfolio-mu-opal.vercel.app/](https://projeto-portfolio-mu-opal.vercel.app/)
+**[Acessar portfólio](https://projeto-portfolio-mu-opal.vercel.app/)** · [Protótipo no Figma](https://www.figma.com/proto/TZTT7VDUAMTiSJ4nqys5we/Prototipo-Portfolio-2026?node-id=1-3&p=f&t=WbrKuTLxAOeqlZXi-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)
 
----
+## Funcionalidades
 
-## 🚧 Status do Projeto: Em Desenvolvimento / Reestruturação
+- **Home:** apresentação, ferramentas, projetos em destaque e contato.
+- **Projetos:** galeria com 13 projetos, capturas de tela, tecnologias e links.
+- **Sobre mim:** trajetória profissional, formação acadêmica e aplicação de tecnologia em problemas reais.
+- **Roadmap:** trilha interativa de conhecimentos, detalhes de cada habilidade e certificados de HTML, CSS e JavaScript.
 
-O projeto encontra-se atualmente em fase ativa de construção e evolução arquitetural. A interface está sendo migrada e estruturada do zero em uma arquitetura baseada em componentes com **React + Vite** e **Tailwind CSS**, seguindo uma identidade visual própria criada no Figma.
+## Tecnologias
 
----
+- React e JavaScript (ES6+)
+- Vite e React Router
+- Tailwind CSS
+- HTML5 Canvas
+- Git e GitHub
+- Figma
+- Vercel
 
-## 🛠️ Tecnologias Utilizadas
+## Executar localmente
 
-- **React** — Biblioteca para construção de interfaces baseadas em componentes.
-- **Vite** — Ferramenta de build e ambiente de desenvolvimento rápido.
-- **JavaScript (ES6+)** — Lógica da aplicação e manipulação dinâmica de dados.
-- **Tailwind CSS** — Estilização utilitária, responsividade e design system.
-- **HTML5 Canvas** — Renderização do background animado em estilo pixel art retrô.
-- **Vercel** — Hospedagem e deploy contínuo.
+É necessário ter Node.js compatível com a versão do Vite e npm instalados.
 
----
+```bash
+git clone https://github.com/luizguilhermee13/Projeto-Portfolio.git
+cd Projeto-Portfolio/projetoPortfolio
+npm ci
+npm run dev
+```
 
-## 🎯 Planejamento e Próximos Passos
+O Vite informa o endereço local no terminal.
 
-- ⚛️ **Componentização Completa:** Finalizar a estruturação dos cards de projetos, seções de experiência e navegação.
-- 📱 **Responsividade:** Refinar a adaptação de layout para dispositivos móveis e tablets.
-- ⚡ **Interatividade & Animações:** Aprimorar transições, efeitos visuais e navegação entre seções.
-- 🔌 **Expansão Futura:** Preparar a base para futuras integrações (como formulário de contato funcional e recursos de back-end).
+```bash
+npm run lint     # análise estática
+npm run build    # build de produção em dist/
+npm run preview  # prévia do build
+```
 
----
+## Estrutura
 
-## 🎨 Protótipo e Design
+```text
+projetoPortfolio/
+├── src/
+│   ├── assets/       # Imagens dos projetos
+│   ├── components/   # Layout, seções, cards, UI e roadmap
+│   ├── data/         # Projetos, experiências, cores e conhecimentos
+│   ├── pages/        # Home, Projetos, Sobre e Roadmap
+│   ├── router/       # Rotas da aplicação
+│   ├── App.jsx
+│   └── index.css     # Tema e estilos globais
+├── package.json
+└── vercel.json       # Redirecionamento das rotas da SPA
+```
 
-O planejamento visual, paleta de cores e estrutura de interface podem ser conferidos no protótipo do Figma:  
-👉 **[Acessar Protótipo no Figma](https://www.figma.com/proto/TZTT7VDUAMTiSJ4nqys5we/Prototipo-Portfolio-2026?node-id=1-3&p=f&t=WbrKuTLxAOeqlZXi-0&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1)**
+Os dados são separados dos componentes para facilitar a manutenção. A Home reutiliza os quatro primeiros projetos da galeria, e as cores das tecnologias são compartilhadas entre as páginas.
+
+## Deploy
+
+Aplicação publicada na Vercel, com deploy a partir da branch `main`. O diretório da aplicação é `projetoPortfolio`.
+
+## Contato
+
+- [GitHub](https://github.com/luizguilhermee13)
+- [LinkedIn](https://www.linkedin.com/in/luiz-delila-56a38a203/)
+
+Projeto pessoal em evolução contínua.
